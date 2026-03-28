@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: my-robot-pkg
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: deep_06
+Maintainer-email: deep_06@todo.todo
+License: TODO: License declaration
+Provides-Extra: test
